@@ -1,0 +1,177 @@
+/* Role-specific themes */
+.user-theme h1 { color: #007bff; }       /* Blue for User */
+.volunteer-theme h1 { color: #28a745; }  /* Green for Volunteer */
+.admin-theme h1 { color: #dc3545; }      /* Red for Admin */
+
+/* Dashboard base */
+.dashboard {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f5f7fa;
+}
+
+.dashboard h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Stats section */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.card {
+  flex: 1;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+}
+
+/* Colored cards */
+.orange { background-color: #f39c12; }
+.green { background-color: #27ae60; }
+.red { background-color: #e74c3c; }
+.blue { background-color: #3498db; }
+
+/* Report Issue section */
+.report-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.report-section h2 {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.report-form label {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.report-form input[type="text"],
+.report-form input[type="file"],
+.report-form input[type="email"],
+.report-form input[type="tel"],
+.report-form input[type="password"],
+.report-form textarea,
+.report-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.report-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.issue-list {
+  display: grid;
+  gap: 15px;
+}
+
+.issue-card {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.issue-card h3 {
+  margin-bottom: 8px;
+}
+
+.issue-card img {
+  max-width: 120px;
+  border-radius: 6px;
+}
+
+.report-form button {
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.report-form button:hover {
+  background-color: #2980b9;
+}
+
+/* Activity section */
+.activity {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.activity h2 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.activity ul {
+  list-style: none;
+  padding: 0;
+}
+
+.activity li {
+  background: #e9ecef;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Actions section */
+.actions {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.actions h2 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.actions button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.actions button:hover {
+  background: #0056b3;
+}
